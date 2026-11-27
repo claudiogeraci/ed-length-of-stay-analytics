@@ -24,7 +24,7 @@ This project investigates operational factors influencing Emergency Department L
 
 With additional analytical time, the investigation would expand to examine:
 * **Arrival Time-of-Day Patterns:** Hourly arrival distributions to evaluate how clinical shift staffing aligns with peak ED patient inflows.
-* **ED Sub-Interval Journey Timings:** Granular stage durations—such as time to triage and time to clinical decision—to pinpoint specific internal workflow bottlenecks.
+* **ED Sub-Interval Journey Timings:** Granular stage durations such as time to triage and time to clinical decision to pinpoint specific internal workflow bottlenecks.
 * **Inpatient Bed Occupancy:** Hospital bed occupancy rates to quantify how downstream inpatient capacity correlates with ED four-hour breaches.
 
 ## Scalability & Data Engineering Roadmap
